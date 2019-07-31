@@ -5,6 +5,8 @@
 
 all the Linux Stuff i used over the last 10 years
 
+![](https://corgan2222.github.io/dotfiles/checkout.jpg)
+
 ## Table of Contents
 
 - [Dotfiles - Alias and basic Functions](#dotfiles---alias-and-basic-functions)
